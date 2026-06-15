@@ -1,0 +1,6 @@
+{
+  "name": "Spanish Exam Ticket Prep",
+  "description": "Bilingual (Russian/Armenian) conversational Spanish evaluation using 3D random tickets and Gemini grammar validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
